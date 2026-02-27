@@ -1,0 +1,44 @@
+# Learn more: https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# dependencies
+**/node_modules/
+**/.pnp
+**/.pnp.js
+
+# builds / coverage
+**/build/
+**/dist/
+**/web-build/
+**/coverage/
+**/*.tsbuildinfo
+
+# Expo / Metro
+**/.expo/
+**/.kotlin/
+**/.metro-health-check*
+**/expo-env.d.ts
+
+# React Native / Native artifacts
+**/*.orig.*
+**/*.jks
+**/*.p8
+**/*.p12
+**/*.key
+**/*.mobileprovision
+**/*.pem
+
+# local env files (keep examples)
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+**/*.log
+
+# misc
+.DS_Store
+
